@@ -44,24 +44,6 @@ streamlit run app.py
 ```
 
 ---
-
-## 📁 Projektstruktur
-
-```text
-listentics/
-  venv/              # virtuelle Umgebung (nicht im Git)
-  app.py             # Einstiegspunkt der App
-  requirements.txt   # Python Abhängigkeiten
-  .gitignore
-  README.md
-  src/               # Business-Logik
-  pages/             # Streamlit Multi-Page Views
-  assets/            # Bilder / statische Dateien
-  data/              # Daten (optional)
-```
-
----
-
 ## Virtuelle Umgebung deaktivieren
 
 ```bash
